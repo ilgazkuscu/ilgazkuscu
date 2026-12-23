@@ -11,6 +11,14 @@ macroeconomic forecasting, and particle-physics analysis.
 [LinkedIn](https://www.linkedin.com/in/ilgazkuscu) ·
 [SignalOS demo](https://signalos-showcase.vercel.app/showcase)
 
+## Papers
+
+- Ali Suvizi, Srinija Ramichetty, Ege Dogan, **Ilgaz Kuscu**, Suresh Subramaniam, Guru Venkataramani. *Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions.* 2026. [arXiv:2612.24764](https://arxiv.org/abs/2612.24764) · [DOI](https://doi.org/10.48550/arXiv.2612.24764) · [PDF](https://arxiv.org/pdf/2612.24764)
+- Cantay Caliskan, **Ilgaz Kuscu**. *Emotional Displays and Bilateral Relations: Evidence from 920 Filmed Meetings of American Presidents.* 2026. [SSRN 7798638](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7798638) · [DOI](https://doi.org/10.2139/ssrn.7798638)
+- Cantay Caliskan, **Ilgaz Kuscu**. *Faces of Diplomacy: A Corpus of Filmed Meetings between American Presidents and Foreign Leaders.* 2026. [SSRN 7788838](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7788838) · [DOI](https://doi.org/10.2139/ssrn.7788838)
+
+[Google Scholar](https://scholar.google.com/citations?user=_D7Qv_4AAAAJ) · [ORCID](https://orcid.org/0009-0006-0860-7327)
+
 ## Selected Work
 
 ### [SignalOS](https://github.com/ilgazkuscu/SignalOS)
